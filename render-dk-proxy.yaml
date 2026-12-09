@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: dk-english-direct
+    runtime: static
+    buildCommand: 'true'
+    staticPublishPath: .
+    routes:
+      - type: redirect
+        source: /dk
+        destination: /dk/
+      - type: rewrite
+        source: /dk/*
+        destination: https://dk-dian-du-english.minhaoli52.chatgpt.site/*
