@@ -5,9 +5,9 @@ services:
     buildCommand: 'true'
     staticPublishPath: .
     routes:
-      - type: redirect
-        source: /dk
-        destination: /dk/
       - type: rewrite
         source: /dk/*
         destination: https://dk-dian-du-english.minhaoli52.chatgpt.site/*
+      - type: redirect
+        source: /dk
+        destination: /dk/
